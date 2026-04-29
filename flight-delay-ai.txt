@@ -1,0 +1,16 @@
+flight-delay-ai/
+│── data/
+│── models/
+│── notebooks/
+│── src/
+│   ├── preprocess.py
+│   ├── train_classifier.py
+│   ├── train_regressor.py
+│   ├── predict.py
+│   ├── weather_api.py
+│   ├── explain.py
+│   ├── retrain.py
+│── dashboard/
+│   └── app.py
+│── requirements.txt
+│── README.md
